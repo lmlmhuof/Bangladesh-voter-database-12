@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aot"]={"aotadur":[270188],"aotad":[508394,403026,94803,116277,233683,1492536],"aotal":[1615890]};

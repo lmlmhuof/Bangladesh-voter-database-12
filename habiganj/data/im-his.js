@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:his"]={"hisena":[122722],"hisabi":[174247],"hison":[517446],"hisur":[1057980],"hisunonesa":[1240895]};

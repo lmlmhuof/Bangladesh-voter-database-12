@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mso"]={"msot":[191002],"msod":[261082],"msodor":[570754],"msob":[781130,20579,151355,10885]};

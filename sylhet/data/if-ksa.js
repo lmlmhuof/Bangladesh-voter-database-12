@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ksa"]={"ksant":[301407,1480015],"ksatir":[2663402]};

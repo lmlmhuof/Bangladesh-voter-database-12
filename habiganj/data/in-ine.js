@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ine"]={"inem":[1309042,323247],"inet":[1499286]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lug"]={"lugoj":[961812],"lugos":[1369871]};

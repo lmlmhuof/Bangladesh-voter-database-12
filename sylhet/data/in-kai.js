@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kai"]={"kaid":[1022443]};

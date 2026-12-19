@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pib"]={"pibor":[286537],"pibas":[771263]};

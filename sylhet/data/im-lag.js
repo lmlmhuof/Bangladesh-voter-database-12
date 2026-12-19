@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lag"]={"lagojan":[658447,40612,538066]};

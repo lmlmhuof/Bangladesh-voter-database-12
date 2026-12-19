@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ski"]={"skil":[426886,1287650],"skikriti":[1044416]};

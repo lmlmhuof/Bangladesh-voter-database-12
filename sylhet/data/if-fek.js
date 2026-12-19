@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fek"]={"fekuya":[427525],"fekom":[555724],"feku":[987879],"feki":[2340345]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asn"]={"asngkori":[562066],"asngbi":[605116,15,423]};

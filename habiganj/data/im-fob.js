@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fob"]={"fobosan":[20818,6679,1051492],"fobosa":[248768],"fobonoma":[271706],"fobaj":[309958],"fobos":[356251],"fobon":[583640],"fobar":[598651],"foburer":[752137],"fobija":[772412],"fobida":[1689752],"fobidon":[1716219]};

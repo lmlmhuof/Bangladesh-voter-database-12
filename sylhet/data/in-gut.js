@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gut"]={"guta":[2236158,14069,38493,10070,11724,86899]};

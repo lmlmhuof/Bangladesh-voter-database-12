@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:and"]={"andor":[239596,52209,63,43,2,406,85],"andoy":[291866],"andhora":[398051],"andura":[398059,459851],"andul":[487268],"andhura":[526194],"andomoyi":[815289],"andobunesa":[887826],"andini":[1343469],"andoni":[1357698],"andi":[1423724,9,17,12,17,41744],"andani":[1428927],"andhes":[1790525]};

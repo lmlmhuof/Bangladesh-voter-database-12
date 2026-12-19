@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kui"]={"kuili":[240700],"kuinar":[292917],"kuin":[399652,16,200,122,879572,590642],"kuitori":[432927,827009],"kuit":[535550],"kuitorun":[1247653],"kuiran":[1860850],"kuinola":[2029812,18],"kuinuri":[2645156],"kuinur":[2645620]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yua"]={"yuam":[386443,31626]};

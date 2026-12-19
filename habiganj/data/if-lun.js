@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lun"]={"lundur":[172317,2543,384261,11,351124],"lunodor":[506974],"lundu":[911613,697054,71295,38085],"lungfur":[1125554],"lungi":[1355219],"lunondor":[1644832],"lundor":[1650305],"lunodur":[1763577]};

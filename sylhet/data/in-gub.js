@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gub"]={"gubind":[593966],"gubeda":[1754717]};

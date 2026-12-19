@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hag"]={"hagoru":[193744,240,301,1418392,32,2,119,37,1114,294]};

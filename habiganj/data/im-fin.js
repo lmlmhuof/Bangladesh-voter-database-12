@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fin"]={"finaseroma":[239993],"finosil":[968102]};

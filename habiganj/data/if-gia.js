@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gia"]={"gia":[1301714,29,6,193]};

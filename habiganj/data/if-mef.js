@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mef"]={"mefor":[819989,10829]};

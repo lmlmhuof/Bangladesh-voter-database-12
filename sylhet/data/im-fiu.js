@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fiu"]={"fiu":[2191764,65310,64452]};

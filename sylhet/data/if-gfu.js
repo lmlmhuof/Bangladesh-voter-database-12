@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gfu"]={"gfur":[750471,111260]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pti"]={"ptinga":[93468,2637507],"pti":[1615071,707,4,100,256,45026,231]};

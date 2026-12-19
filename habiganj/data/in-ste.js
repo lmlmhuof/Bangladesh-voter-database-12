@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ste"]={"stering":[50448],"stefi":[50678],"stelin":[1018354]};

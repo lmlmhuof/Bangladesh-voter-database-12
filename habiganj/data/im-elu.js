@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:elu"]={"elutaj":[1284039,105]};

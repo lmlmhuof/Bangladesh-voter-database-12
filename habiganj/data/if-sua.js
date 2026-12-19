@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sua"]={"suarj":[384569],"sua":[709573,871894],"suahomod":[764435,69],"suangsu":[1006094]};

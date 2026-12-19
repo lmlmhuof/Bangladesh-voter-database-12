@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kup"]={"kupera":[232912],"kupojan":[253249,390152,492586],"kupun":[506183],"kupilobasi":[524425],"kupamori":[704066],"kupi":[1150362],"kupotara":[1356351],"kupotera":[1356353],"kupisa":[1435788],"kupasundori":[1481926],"kupur":[1860555],"kupina":[2476471],"kupiya":[2675891]};

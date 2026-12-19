@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rug"]={"rugeya":[698825],"ruga":[1454016,175,2827]};

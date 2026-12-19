@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lai"]={"laisolam":[1218974]};

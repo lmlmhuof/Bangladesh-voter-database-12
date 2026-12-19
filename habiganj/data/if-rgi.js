@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rgi"]={"rgiy":[1007061]};

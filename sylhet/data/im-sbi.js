@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sbi"]={"sbikriti":[210150,268356,436705,63,147762,210,312800,117,2,236],"sbimul":[220053],"sbirer":[287491],"sbika":[476363],"sbiani":[593921],"sbiroma":[867468],"sbibi":[1469304],"sbiru":[1770545],"sbibriti":[2239455],"sbirun":[2772628]};

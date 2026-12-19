@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fel"]={"felem":[389285],"felu":[433782,659055],"felodosi":[1357682]};

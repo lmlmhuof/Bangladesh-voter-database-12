@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rig"]={"rigom":[341575,1929,1048]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pns"]={"pnsa":[50603]};

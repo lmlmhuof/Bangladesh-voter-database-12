@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rsn"]={"rsnia":[1083800]};

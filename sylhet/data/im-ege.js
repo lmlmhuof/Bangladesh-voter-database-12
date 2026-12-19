@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ege"]={"egeni":[1149330,6,19,2,756264],"egetri":[1149345]};

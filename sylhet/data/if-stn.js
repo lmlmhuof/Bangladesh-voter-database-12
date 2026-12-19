@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stn"]={"stnarayon":[193899,1383130,145,20]};

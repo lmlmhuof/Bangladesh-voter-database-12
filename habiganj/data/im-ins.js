@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ins"]={"insil":[232203,692364],"insi":[520800],"insila":[623752],"insa":[764086],"insin":[844495],"insira":[855320],"insab":[1193411]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eip"]={"eipures":[996774]};

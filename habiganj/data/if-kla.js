@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kla"]={"klanoson":[50436,2,2,13,165],"klan":[50722,17],"klabi":[387548],"klanti":[1013131,486833]};

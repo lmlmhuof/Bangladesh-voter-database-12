@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:liu"]={"liu":[50442,3],"liur":[1604756,70699]};

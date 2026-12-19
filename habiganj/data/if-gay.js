@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gay"]={"gaya":[46636],"gayeb":[217940,398047,120,3589,77,1155,1146,345901],"gayes":[661162],"gayobula":[968047],"gayusa":[1450634],"gayen":[1553880]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uti"]={"utiyan":[50627,11,27,35,55],"utindr":[417907,283,138,440,230917,482]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stf"]={"stful":[562493,259266,6901,10547]};

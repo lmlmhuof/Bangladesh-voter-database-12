@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ise"]={"isem":[449272,569833,434,2,328999],"iseme":[1338276],"isemehasim":[1699694]};

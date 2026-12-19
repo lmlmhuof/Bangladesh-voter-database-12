@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yar"]={"yarekul":[227303],"yara":[1533402,1,15180,6294,257547,656492],"yarun":[2265832]};

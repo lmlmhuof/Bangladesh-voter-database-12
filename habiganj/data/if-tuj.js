@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tuj"]={"tujomudin":[149711],"tujab":[172362],"tuj":[399093,10719],"tujomul":[607516],"tujamil":[617504,92674,281197,82779,284,5709],"tujumil":[639239],"tujam":[886697],"tujomil":[1073696],"tujamel":[1090600]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:juf"]={"jufera":[262147,173044,1054160],"jufayer":[283505],"jufu":[521788],"jufi":[947679],"jufen":[1334872],"jufayed":[1797963],"jufora":[1925961,62569,37920,63297,5021],"jufayel":[2019926],"jufetun":[2418046],"juforatul":[2857716]};

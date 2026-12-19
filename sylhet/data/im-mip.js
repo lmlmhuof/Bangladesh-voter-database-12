@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mip"]={"mipora":[804122,1494467],"mipa":[1085317]};

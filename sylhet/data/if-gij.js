@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gij"]={"gijamod":[2656191],"gijas":[2727103]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:stn"]={"stnarayon":[49484],"stnahar":[688380],"stnami":[1501393,2,252,545,12]};

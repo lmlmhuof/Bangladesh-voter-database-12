@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ges"]={"geson":[231523,574532],"gesoni":[240157,135446],"gesani":[622931],"gesi":[780297,289852],"ges":[991787],"gesun":[1695242]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isp"]={"ispinonjar":[253056],"ispat":[1308295,305076]};

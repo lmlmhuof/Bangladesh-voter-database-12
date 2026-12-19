@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:org"]={"orgjotara":[477989],"org":[485098,900,160296,6810,259872,2,153],"orgj":[486014,58],"orgojita":[487799,135,163977],"orgomoyi":[652082,260922],"orgjomoy":[656341],"orgotara":[659698]};

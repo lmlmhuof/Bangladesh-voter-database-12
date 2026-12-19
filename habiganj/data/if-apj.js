@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apj"]={"apjot":[1035027,90033,98998,238613]};

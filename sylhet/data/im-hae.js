@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hae"]={"haeyatun":[154515],"haeyarun":[1329059]};

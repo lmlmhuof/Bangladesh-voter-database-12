@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:epo"]={"epotar":[198349,4620,952],"eporan":[386063],"epolu":[523390,59,1925480],"eporul":[1302692],"epol":[2214319]};

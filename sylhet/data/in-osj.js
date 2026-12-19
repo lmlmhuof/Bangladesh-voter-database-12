@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osj"]={"osjuta":[389723,206981],"osjut":[397118,22963,107524]};

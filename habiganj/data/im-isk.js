@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isk"]={"iskul":[296667,52528],"iskondor":[374895,19085],"iskandor":[514088,666616]};

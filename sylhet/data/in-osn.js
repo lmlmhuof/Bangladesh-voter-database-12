@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osn"]={"osnoli":[2258862],"osnat":[2532438]};

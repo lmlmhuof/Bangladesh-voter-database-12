@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ugr"]={"ugrosen":[338601,1000822],"ugr":[565206],"ugrokonth":[566781]};

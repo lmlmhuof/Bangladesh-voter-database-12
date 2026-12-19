@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adb"]={"adbul":[234827,229478,87319,181223,470753],"adbur":[379046]};

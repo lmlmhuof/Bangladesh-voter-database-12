@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:klo"]={"klostar":[2794981]};

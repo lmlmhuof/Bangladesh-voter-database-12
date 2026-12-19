@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utr"]={"utriant":[647013]};

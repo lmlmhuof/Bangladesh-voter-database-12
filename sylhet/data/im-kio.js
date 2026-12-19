@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kio"]={"kiori":[908474],"kiorun":[1380693,4],"kiom":[2310710],"kiobi":[2371771,24],"kior":[2721577,2,1,1]};

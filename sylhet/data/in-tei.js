@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tei"]={"teilang":[1616031],"teim":[2167042]};

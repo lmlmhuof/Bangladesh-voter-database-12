@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ufa"]={"ufaton":[1695474],"ufatun":[1882304,33,56,247,142]};

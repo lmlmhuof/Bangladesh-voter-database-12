@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aot"]={"aotad":[232118,680559,209805,1725993],"aotadujaman":[481539,88765,36646],"aotir":[1678751],"aotos":[2159957]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uad"]={"uadini":[799064,320173,388647]};

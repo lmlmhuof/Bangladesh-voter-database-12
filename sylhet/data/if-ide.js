@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ide"]={"idelokani":[237195],"idel":[429967],"idek":[1021588,2,4,797,34,32,162,53,1754840,2,9],"iden":[1401533]};

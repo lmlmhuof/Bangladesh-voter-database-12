@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leu"]={"leuis":[50441],"leudhor":[484579,171044,208,139951],"leu":[647775,1091283]};

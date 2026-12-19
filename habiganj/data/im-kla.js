@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kla"]={"klarinda":[50627,11,27,35,55],"klanti":[50731,962400],"kla":[402003],"klastar":[510746,1085080],"klasoton":[1712014],"klara":[1790397]};

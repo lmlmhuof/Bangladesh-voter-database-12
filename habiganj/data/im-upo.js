@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:upo"]={"upobasi":[56,1127182],"upodhja":[44769],"upola":[325382],"uposona":[348267,1367092,35806],"upotara":[485954,436,4,976,21,70,164342,7915],"uporaj":[547775],"upongbala":[677202],"upomoyi":[746041,157],"upolota":[778698,67226],"upobahar":[1059803],"upoma":[1285468,194,283252,6391],"upotun":[1738367]};

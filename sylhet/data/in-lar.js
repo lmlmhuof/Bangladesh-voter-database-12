@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lar"]={"lares":[137310],"laroka":[364979],"lara":[388616,80443,2129430],"laru":[483793,598345,819395],"lari":[1615463],"larihun":[1616357],"laruya":[2442688]};

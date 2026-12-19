@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sbe"]={"sbepon":[240437],"sbeta":[312382,111417,152872,409446,53964,335511,1193489],"sbetangini":[317556],"sberoyar":[1862827],"sbetobala":[2198923],"sbet":[2445681,383029]};

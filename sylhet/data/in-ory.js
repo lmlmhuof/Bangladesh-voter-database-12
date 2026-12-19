@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ory"]={"oryahid":[2003482],"oryada":[2773712]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pau"]={"paund":[948324,17,37,123,1],"paudar":[2445482]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:abr"]={"abretun":[171427,28,24],"abretunonesa":[171447],"abrijun":[237274],"abrun":[1850721,10110],"abriti":[2226736,16315,683,173,37282,55355],"abritarun":[2546643]};

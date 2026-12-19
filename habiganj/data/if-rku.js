@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rku"]={"rkused":[67141,4,1002383,418142,85344,135901]};

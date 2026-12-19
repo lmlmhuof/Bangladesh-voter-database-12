@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kea"]={"kearem":[1138097]};

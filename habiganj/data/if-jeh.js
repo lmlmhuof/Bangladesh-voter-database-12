@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jeh"]={"jehad":[966822,194966,283,17043],"jehel":[1502503,3,332,4],"jeher":[1680202]};

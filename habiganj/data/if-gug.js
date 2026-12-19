@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gug"]={"guges":[1805297,45,3,117],"gugendr":[1805317,68]};

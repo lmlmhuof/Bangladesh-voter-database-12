@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eda"]={"edad":[490116],"edayet":[746651],"edat":[1214707],"edali":[1634338]};

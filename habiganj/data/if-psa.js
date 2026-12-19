@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:psa"]={"psa":[1251268,97512,455938],"psat":[1499339]};

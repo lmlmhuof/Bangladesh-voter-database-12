@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arm"]={"armis":[948249,1560753],"armostng":[1616116],"armomond":[2298657],"arman":[2650207,686]};

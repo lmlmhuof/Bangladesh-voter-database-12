@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hub"]={"hubera":[196550,1699618,508186,2,2,376],"hubometun":[662504],"hubui":[675248],"hubeja":[1029920,1499697],"hubiyun":[1144149],"huboban":[1851275],"hubi":[2072133],"hubura":[2223267],"hubejan":[2529593],"hubun":[2649665],"hubojan":[2676799]};

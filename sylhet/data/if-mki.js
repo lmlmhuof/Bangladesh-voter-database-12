@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mki"]={"mkim":[2170715,306580],"mkin":[2475078,140042]};

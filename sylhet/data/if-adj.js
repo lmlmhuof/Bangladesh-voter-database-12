@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adj"]={"adjonath":[345255],"adj":[392449,1050959,32536,282054,6],"adjonak":[1557846],"adji":[2829174]};

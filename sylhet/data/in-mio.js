@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mio"]={"mioba":[2059000],"mion":[2185884],"mior":[2320443],"miob":[2326108,287333],"miomajaman":[2721708]};

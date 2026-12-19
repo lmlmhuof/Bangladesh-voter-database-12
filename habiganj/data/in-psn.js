@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:psn"]={"psna":[50601,40,3,58,14,13,16]};

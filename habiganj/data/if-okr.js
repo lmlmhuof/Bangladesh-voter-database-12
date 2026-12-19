@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okr"]={"okrur":[463537,14567,6699,427078,206965,8768,535814],"okrob":[521169],"okror":[715661,396884,6316],"okram":[771156],"okrom":[1047958],"okruromoni":[1118863],"okruromin":[1663442]};

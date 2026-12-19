@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iuf"]={"iufuf":[1305976,436434,103086,48154,787088]};

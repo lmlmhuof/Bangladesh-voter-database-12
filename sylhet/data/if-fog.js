@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fog"]={"fogiya":[185753],"fogu":[448153,379,6162,1260136,368168],"fogojul":[620521],"fogoli":[680305],"fogesosondr":[931191],"fogindr":[1226579],"foges":[1238124],"fogora":[1660979],"fogi":[1826744,1027107],"fogendr":[2301641]};

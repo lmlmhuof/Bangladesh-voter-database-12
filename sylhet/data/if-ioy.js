@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ioy"]={"ioyar":[783549,216471]};

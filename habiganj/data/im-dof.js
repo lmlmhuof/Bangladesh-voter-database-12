@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dof"]={"dofina":[343018],"doforaj":[825691,2503,13473,13576,52744],"dofi":[1008843],"dofo":[1499327,8],"dof":[1667991]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pti"]={"pti":[1614933,379,405,58,44,209,42]};

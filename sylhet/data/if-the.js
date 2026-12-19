@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:the"]={"thekon":[126892,566],"thena":[468145],"thepu":[499878],"theki":[1804213,537144]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:urj"]={"urjola":[369050,632299,614018],"urjoban":[880748,6,2,111721],"urjobibi":[1113730],"urjun":[1388434,1065512],"urja":[1615618]};

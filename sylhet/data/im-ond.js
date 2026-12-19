@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ond"]={"ondomoyi":[454926],"ondoda":[846887],"ondi":[1577103],"ondoli":[1713989]};

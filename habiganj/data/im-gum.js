@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gum"]={"gumur":[126299],"gumitria":[409554,247521],"gumoroban":[524206],"gumi":[1357640,116,69586,778,40],"gumoti":[1414824,141762],"gumotanesa":[1547118]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hed"]={"hedayet":[403744,46152,148,144643,28,116,25,394],"hedayatunesa":[632113],"hedu":[2474198],"hedaya":[2633080]};

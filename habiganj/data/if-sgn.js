@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sgn"]={"sgn":[476187,333831,345082,193765,480478]};

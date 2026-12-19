@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:idr"]={"idris":[227418,1477445],"idriser":[324493],"idrisoma":[544537],"idr":[613444,183330],"idrisa":[613923,311345,602472,1],"idroban":[903881,9355],"idrima":[1283003],"idromala":[1421705]};

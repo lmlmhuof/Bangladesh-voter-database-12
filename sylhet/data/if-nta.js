@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nta"]={"ntanobul":[119257,11,1581,70389],"ntamobul":[119260],"ntambul":[119970,2,4,1,1,379,770,451,11,92070,228746,1366833],"ntambol":[119975],"ntaul":[120917,107],"ntarnobul":[190978,30811],"ntasarj":[311688],"ntangbrang":[1714687]};

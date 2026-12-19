@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hau"]={"hauladar":[252483],"haui":[316022,119710,553,2011,178657],"haula":[820928,731971],"haum":[903064],"haun":[1413494],"hausi":[1701030]};

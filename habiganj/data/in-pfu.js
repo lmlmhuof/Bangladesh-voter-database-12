@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pfu"]={"pful":[96352,238536]};

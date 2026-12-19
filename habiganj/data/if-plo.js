@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:plo"]={"plosomiyel":[50587],"ploson":[564986,82847]};

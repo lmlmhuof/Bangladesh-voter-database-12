@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tou"]={"touris":[713426,410518]};

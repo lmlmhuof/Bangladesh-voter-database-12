@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:knd"]={"knd":[1502938,8,63]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kuf"]={"kuf":[228093],"kufur":[522094,17],"kufor":[528565,2,93,1],"kufil":[633554],"kufol":[633592,586058],"kuforudin":[821925],"kufat":[1020801]};

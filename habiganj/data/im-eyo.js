@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eyo"]={"eyorosan":[570733],"eyor":[570734,99,47,204,176,280816],"eyorosomin":[804359],"eyodosi":[911097,653536]};

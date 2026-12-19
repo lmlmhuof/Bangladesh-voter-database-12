@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ksn"]={"ksnging":[1614996,607],"ksngiya":[1615248,173,446]};

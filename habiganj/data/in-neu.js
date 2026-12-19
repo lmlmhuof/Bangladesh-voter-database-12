@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:neu"]={"neuya":[799183,601639]};

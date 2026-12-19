@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rir"]={"rirendr":[332812,1905916,506168,5527],"ririsi":[409373,1304803],"rirob":[581398],"rirokom":[609877],"riren":[1078200],"riresoram":[1285012],"rirsi":[1901567],"rir":[2156822],"rira":[2825009]};

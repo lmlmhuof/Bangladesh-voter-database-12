@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urd"]={"urdbob":[50910,1029918],"urdu":[1286210],"urdoy":[1388796],"urdob":[1790929]};

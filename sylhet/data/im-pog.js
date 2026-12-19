@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pog"]={"pogor":[1577376,2,2],"pog":[1870860]};

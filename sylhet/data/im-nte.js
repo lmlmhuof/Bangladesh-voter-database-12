@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nte"]={"nteija":[2330639]};

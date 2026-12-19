@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dat"]={"dat":[250146,422960,139173,975763],"datarer":[954851],"datanoda":[1652629]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hik"]={"hikojur":[352041],"hikomat":[465827,9],"hikodar":[729541],"hikomot":[1628441,71622,47713],"hikondor":[1829641]};

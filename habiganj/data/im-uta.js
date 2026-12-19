@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uta"]={"utara":[174914,473040],"utarun":[267150],"utab":[404297],"utabor":[404550],"utabojan":[405503],"utap":[405546],"utaramoyi":[656009]};

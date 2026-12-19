@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kle"]={"klestor":[1309343,146975,1338980,146],"kledis":[1614893,2,39,1305,29],"klera":[2082616],"klestar":[2795051],"klestarenonesa":[2795390]};

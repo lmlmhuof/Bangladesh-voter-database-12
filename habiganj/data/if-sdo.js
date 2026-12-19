@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sdo"]={"sdor":[691400,412472,682905],"sdot":[1059699]};

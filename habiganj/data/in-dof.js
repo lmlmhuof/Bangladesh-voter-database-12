@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dof"]={"doforaj":[1296737],"dofo":[1499327,8]};

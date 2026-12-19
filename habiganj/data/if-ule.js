@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ule"]={"ulendr":[247804,325582,236536],"ules":[857269,798720,146496,160]};

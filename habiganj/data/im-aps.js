@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aps"]={"apsan":[1493703]};

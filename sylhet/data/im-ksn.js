@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ksn"]={"ksngla":[1614866,10,226,138],"ksnging":[1614905,258,140,236,159],"ksngiya":[1614982,316,276,2,689,78],"ksngstiya":[1616110]};

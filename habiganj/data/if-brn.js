@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:brn"]={"brngk":[1718712]};

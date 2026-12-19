@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opa"]={"opanond":[1429425,186303],"opal":[1870636]};

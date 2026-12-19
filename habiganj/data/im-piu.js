@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:piu"]={"piurifikeson":[1341041,112962,107],"piuripikeson":[1453242,416],"piuri":[1453288,841,15,7],"piur":[1628318]};

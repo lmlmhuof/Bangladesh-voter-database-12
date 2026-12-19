@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kou"]={"kousor":[170759],"koula":[763277],"kout":[1765518,112]};

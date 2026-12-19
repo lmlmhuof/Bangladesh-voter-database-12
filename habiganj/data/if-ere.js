@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ere"]={"eres":[757087,68,255,263,118]};

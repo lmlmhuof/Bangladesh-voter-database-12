@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:esu"]={"esuma":[424511],"esu":[623042,1783015,101649,19301,45131]};

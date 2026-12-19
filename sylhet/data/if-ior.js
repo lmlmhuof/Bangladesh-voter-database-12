@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ior"]={"ior":[958666,394205]};

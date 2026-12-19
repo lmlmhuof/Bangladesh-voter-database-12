@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:def"]={"defol":[935371,1311003],"defoli":[1429681,1174447]};

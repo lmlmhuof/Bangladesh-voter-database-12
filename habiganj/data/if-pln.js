@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pln"]={"plng":[50476,96]};

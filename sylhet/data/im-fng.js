@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fng"]={"fngjun":[1267264],"fngki":[2191350,428480,142833]};

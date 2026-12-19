@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jel"]={"jelodar":[440125,93,87,29,28,162],"jela":[742184],"jelu":[1158076,583793],"jelani":[1712081],"jelur":[1736083]};

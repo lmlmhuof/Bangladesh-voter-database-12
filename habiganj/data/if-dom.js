@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dom"]={"doma":[44926,237],"domon":[48667,471015,37180,789012],"domoru":[147463],"domosed":[391548],"domed":[671062],"domor":[726294],"dominik":[1007663],"dombu":[1298896],"domora":[1302330],"domona":[1345784],"dome":[1451550],"domoni":[1453510]};

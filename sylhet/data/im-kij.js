@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kij"]={"kij":[149981],"kijarun":[1079254],"kijira":[1362299],"kijuri":[1568377],"kijun":[2093604,4,13411,522825],"kijum":[2098545],"kijon":[2172338],"kija":[2432140,4]};
